@@ -3,12 +3,12 @@
 #include <UniversalTelegramBot.h>
 
 // ====== WiFi Credentials ======
-const char* ssid = "KCCEMSR_Student";
-const char* password = "Kccemsr@789";
+const char* ssid = "Your_ssid";
+const char* password = "Your_password";
 
 // ====== Telegram Bot Details ======
-String botToken = "8680730671:AAE2pHNhOfMFdbFzYIHCiYTlFIBbX6varHw";
-String chatID = "8310034512";
+String botToken = "Your_bot_token";
+String chatID = "Your_chat_id";
 
 // ====== Telegram Setup ======
 WiFiClientSecure client;
